@@ -1,0 +1,5 @@
+N,serial_total_median,omp_naive_t1_total_median,omp_naive_t2_total_median,omp_naive_t4_total_median,trust_label,notes
+128,0.246283466,0.026090539,0.016154074,0.021068488,exploratory_only,"Small-N results were highly sensitive to shared-machine noise and should not be used as a headline speedup claim."
+256,0.161035610,0.143669454,0.041967836,0.020096369,usable_but_noisy,"Directionally useful after reruns, but still noisier than the main working point."
+512,0.448665275,0.220115683,0.117878415,0.061071654,usable_but_noisy,"Medium-N reruns were more consistent, but not as clean as the N=1024 operating point."
+1024,0.882934456,0.758246161,0.405866453,0.204337042,usable_but_noisy,"Helpful for scaling direction only; serial baseline was still noisy across campaigns."

@@ -1,0 +1,2 @@
+version_name,N,D,DK,DV,tile_size,threads,runs,warmup_runs,q_time,k_time,v_time,score_time,softmax_time,output_time,total_time,median_total_time,min_total_time,max_total_time,stddev_total_time
+serial,1024,128,128,128,32,1,20,2,0.082550181,0.080050722,0.077647460,0.515225719,0.040757051,0.630130624,1.426365985,1.608161499,0.816964173,2.173530291,0.474858062

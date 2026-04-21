@@ -1,0 +1,2 @@
+version_name,N,D,DK,DV,tile_size,threads,runs,warmup_runs,q_time,k_time,v_time,score_time,softmax_time,output_time,total_time,median_total_time,min_total_time,max_total_time,stddev_total_time
+omp_naive,1024,128,128,128,32,8,20,2,0.006311288,0.006319480,0.006300344,0.042642131,0.006132924,0.052666905,0.120374160,0.119161237,0.118632806,0.124911234,0.001915243

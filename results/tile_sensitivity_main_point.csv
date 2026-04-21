@@ -1,0 +1,4 @@
+tile_size,total_median,min_total,max_total,stddev_total,trust_label,notes
+16,0.097582709,0.094557174,0.111901533,0.004393004,trusted_supporting,"Authoritative raw rerun at the main working point; clearly slower than tile 32."
+32,0.066040291,0.061155804,0.078068591,0.003781142,trusted_main_working_point,"Authoritative raw rerun at the main working point; fastest median total and selected default tile size."
+64,0.073990018,0.072769832,0.076576577,0.000752893,trusted_supporting,"Authoritative raw rerun at the main working point; stable and close to tile 32, but still slower."

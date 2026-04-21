@@ -1,0 +1,9 @@
+variant,threads,median_total_time,min_total_time,max_total_time,stddev_total_time,speedup_vs_1t,note
+omp_naive,1,3.674748064,0.788521482,22.957397763,6.580686465,1.00,Authoritative thread-scaling rerun at locked main operating point; strongly noisy on shared node.
+omp_naive,2,0.585217995,0.426152749,12.380075516,4.178240683,6.28,Authoritative thread-scaling rerun at locked main operating point; still highly noisy.
+omp_naive,4,0.213666373,0.213480131,0.216319624,0.000699729,17.20,Authoritative thread-scaling rerun at locked main operating point; stable.
+omp_naive,8,0.119161237,0.118632806,0.124911234,0.001915243,30.84,Authoritative thread-scaling rerun at locked main operating point; stable.
+c3_simd,1,0.216316102,0.216131404,0.217778840,0.000357752,1.00,Authoritative thread-scaling rerun at locked main operating point; stable.
+c3_simd,2,0.141644966,0.120983664,0.188387341,0.018457941,1.53,Authoritative thread-scaling rerun at locked main operating point; moderate noise but clear improvement.
+c3_simd,4,0.061750620,0.060967302,0.075888260,0.003266974,3.50,Authoritative thread-scaling rerun at locked main operating point; stable.
+c3_simd,8,0.034278225,0.033927125,0.035394649,0.000416715,6.31,Authoritative thread-scaling rerun at locked main operating point; stable.

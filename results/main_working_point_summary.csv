@@ -1,0 +1,7 @@
+version,display_name,N,D,DK,DV,threads,tile_size,runs,warmup,total_median,score_time,softmax_time,output_time,trust_label,notes
+serial,serial,1024,128,128,128,1,32,20,2,0.756204365,0.452716579,0.028857101,0.484230040,usable_but_noisy,"Authoritative raw rerun on crunchy3; median is usable, but max/stddev indicate shared-node noise."
+omp_naive,omp_naive,1024,128,128,128,4,32,20,2,0.219516136,0.078946270,0.008039688,0.097057992,trusted_main_working_point,"Authoritative raw rerun on crunchy3; stable main-point OpenMP baseline."
+c1_tiling,C1 (tiling),1024,128,128,128,4,32,20,2,0.376970971,0.577661803,0.042667914,0.517880481,usable_but_noisy,"Authoritative reconstructed C1 rerun; high max/stddev indicate severe outlier noise."
+c2_fused_softmax,C2 (tiling + fused scale-softmax),1024,128,128,128,4,32,20,2,0.209129608,0.093227399,0.008846811,0.079199393,trusted_main_working_point,"Authoritative reconstructed C2 rerun; median is slightly faster than omp_naive at this operating point."
+c3_simd,C3 (tiling + fused scale-softmax + SIMD),1024,128,128,128,4,32,20,2,0.062799158,0.039247230,0.007226835,0.026689444,trusted_main_working_point,"Authoritative current C3 rerun; fastest median total. One high outlier inflates average/stddev, but median/min remain tight."
+blas_score_output,BLAS score/output baseline,1024,128,128,128,4,32,20,2,0.165116299,0.061570600,0.043409169,0.025754694,usable_but_noisy,"Authoritative BLAS rerun; score/output use BLAS, but max/stddev indicate notable outlier noise."

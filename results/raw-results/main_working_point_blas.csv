@@ -1,0 +1,2 @@
+version_name,N,D,DK,DV,tile_size,threads,runs,warmup_runs,q_time,k_time,v_time,score_time,softmax_time,output_time,total_time,median_total_time,min_total_time,max_total_time,stddev_total_time
+blas_score_output,1024,128,128,128,32,4,20,2,0.074599791,0.070527751,0.123957399,0.061570600,0.043409169,0.025754694,0.399821375,0.165116299,0.160936342,2.423665949,0.555721587

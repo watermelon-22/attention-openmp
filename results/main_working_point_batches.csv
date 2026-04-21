@@ -1,0 +1,7 @@
+version,display_name,batch,N,D,DK,DV,threads,tile_size,runs,warmup,total_median,score_time,softmax_time,output_time,min_total,max_total,trust_label,source_note
+serial,serial,1,1024,128,128,128,1,32,20,2,0.756204365,0.452716579,0.028857101,0.484230040,0.731271522,3.182063642,usable_but_noisy,"Authoritative raw file: results/raw-results/main_working_point_serial.csv"
+omp_naive,omp_naive,1,1024,128,128,128,4,32,20,2,0.219516136,0.078946270,0.008039688,0.097057992,0.213404575,0.222742981,trusted_main_working_point,"Authoritative raw file: results/raw-results/main_working_point_omp_naive.csv"
+c1_tiling,C1 (tiling),1,1024,128,128,128,4,32,20,2,0.376970971,0.577661803,0.042667914,0.517880481,0.208248624,7.008741461,usable_but_noisy,"Authoritative raw file: results/raw-results/main_working_point_c1.csv"
+c2_fused_softmax,C2 (tiling + fused scale-softmax),1,1024,128,128,128,4,32,20,2,0.209129608,0.093227399,0.008846811,0.079199393,0.204403488,0.218622234,trusted_main_working_point,"Authoritative raw file: results/raw-results/main_working_point_c2.csv"
+c3_simd,C3 (tiling + fused scale-softmax + SIMD),1,1024,128,128,128,4,32,20,2,0.062799158,0.039247230,0.007226835,0.026689444,0.062034257,0.277038170,trusted_main_working_point,"Authoritative raw file: results/raw-results/main_working_point_c3.csv"
+blas_score_output,BLAS score/output baseline,1,1024,128,128,128,4,32,20,2,0.165116299,0.061570600,0.043409169,0.025754694,0.160936342,2.423665949,usable_but_noisy,"Authoritative raw file: results/raw-results/main_working_point_blas.csv"

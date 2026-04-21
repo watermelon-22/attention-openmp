@@ -1,0 +1,13 @@
+ Performance counter stats for './attention_main --N 1024 --D 128 --DK 128 --DV 128 --threads 1 --tile-size 32 --runs 5 --warmup 1 --mode omp_opt':
+
+     3,348,683,547      cycles:u                                                                (49.97%)
+     4,473,943,907      instructions:u                   #    1.34  insn per cycle              (66.65%)
+        45,709,334      cache-references:u                                                      (50.04%)
+           494,490      cache-misses:u                   #    1.08% of all cache refs           (50.03%)
+        43,839,154      L1-dcache-load-misses:u                                                 (66.72%)
+           484,687      LLC-load-misses:u                                                       (49.96%)
+
+       1.606687097 seconds time elapsed
+
+       1.542044000 seconds user
+       0.017419000 seconds sys

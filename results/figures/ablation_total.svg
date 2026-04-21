@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<style>
+text { font-family: Helvetica, Arial, sans-serif; fill: #222; }
+.tick { font-size: 11px; }
+.label { font-size: 12px; }
+.title { font-size: 18px; font-weight: 600; }
+.value { font-size: 10px; }
+</style>
+<rect x="0" y="0" width="760" height="420" fill="white" />
+<text class="title" x="380" y="28" text-anchor="middle">Main Working Point Ablation</text>
+<line x1="80" y1="330.0" x2="700" y2="330.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="72" y="334.0" text-anchor="end">0.000</text>
+<line x1="80" y1="260.0" x2="700" y2="260.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="72" y="264.0" text-anchor="end">0.108</text>
+<line x1="80" y1="190.0" x2="700" y2="190.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="72" y="194.0" text-anchor="end">0.217</text>
+<line x1="80" y1="120.0" x2="700" y2="120.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="72" y="124.0" text-anchor="end">0.325</text>
+<line x1="80" y1="50.0" x2="700" y2="50.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="72" y="54.0" text-anchor="end">0.434</text>
+<line x1="80" y1="330" x2="700" y2="330" stroke="#444" stroke-width="1" />
+<line x1="80" y1="330" x2="80" y2="50" stroke="#444" stroke-width="1" />
+<rect x="114.9" y="188.2" width="85.2" height="141.8" fill="#4C78A8" />
+<text class="label" x="157.5" y="352" text-anchor="middle">naive</text>
+<text class="value" x="157.5" y="182.2" text-anchor="middle">0.220</text>
+<rect x="269.9" y="86.5" width="85.2" height="243.5" fill="#F58518" />
+<text class="label" x="312.5" y="352" text-anchor="middle">C1</text>
+<text class="value" x="312.5" y="80.5" text-anchor="middle">0.377</text>
+<rect x="424.9" y="194.9" width="85.2" height="135.1" fill="#54A24B" />
+<text class="label" x="467.5" y="352" text-anchor="middle">C2</text>
+<text class="value" x="467.5" y="188.9" text-anchor="middle">0.209</text>
+<rect x="579.9" y="289.4" width="85.2" height="40.6" fill="#E45756" />
+<text class="label" x="622.5" y="352" text-anchor="middle">C3</text>
+<text class="value" x="622.5" y="283.4" text-anchor="middle">0.063</text>
+</svg>

@@ -1,0 +1,9 @@
+.DS_Store
+attention_main
+test_small
+test_openmp
+test_blas
+*.o
+build/
+__pycache__/
+*.pyc

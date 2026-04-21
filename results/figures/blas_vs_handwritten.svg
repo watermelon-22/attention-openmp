@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<style>
+text { font-family: Helvetica, Arial, sans-serif; fill: #222; }
+.tick { font-size: 11px; }
+.label { font-size: 12px; }
+.title { font-size: 18px; font-weight: 600; }
+.value { font-size: 10px; }
+</style>
+<rect x="0" y="0" width="920" height="460" fill="white" />
+<text class="title" x="460" y="28" text-anchor="middle">BLAS vs Handwritten Main-Point Comparison</text>
+<line x1="90" y1="350.0" x2="850" y2="350.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="82" y="354.0" text-anchor="end">0.000</text>
+<line x1="90" y1="275.0" x2="850" y2="275.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="82" y="279.0" text-anchor="end">0.063</text>
+<line x1="90" y1="200.0" x2="850" y2="200.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="82" y="204.0" text-anchor="end">0.126</text>
+<line x1="90" y1="125.0" x2="850" y2="125.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="82" y="129.0" text-anchor="end">0.189</text>
+<line x1="90" y1="50.0" x2="850" y2="50.0" stroke="#dddddd" stroke-width="1" />
+<text class="tick" x="82" y="54.0" text-anchor="end">0.252</text>
+<line x1="90" y1="350" x2="850" y2="350" stroke="#444" stroke-width="1" />
+<line x1="90" y1="350" x2="90" y2="50" stroke="#444" stroke-width="1" />
+<rect x="112.8" y="89.1" width="30.4" height="260.9" fill="#4C78A8" />
+<rect x="149.3" y="101.5" width="30.4" height="248.5" fill="#54A24B" />
+<rect x="185.8" y="275.4" width="30.4" height="74.6" fill="#E45756" />
+<rect x="222.2" y="153.8" width="30.4" height="196.2" fill="#72B7B2" />
+<text class="label" x="167.5" y="372" text-anchor="middle">total</text>
+<rect x="302.8" y="256.2" width="30.4" height="93.8" fill="#4C78A8" />
+<rect x="339.3" y="239.2" width="30.4" height="110.8" fill="#54A24B" />
+<rect x="375.8" y="303.4" width="30.4" height="46.6" fill="#E45756" />
+<rect x="412.2" y="276.8" width="30.4" height="73.2" fill="#72B7B2" />
+<text class="label" x="357.5" y="372" text-anchor="middle">score</text>
+<rect x="492.8" y="234.7" width="30.4" height="115.3" fill="#4C78A8" />
+<rect x="529.3" y="255.9" width="30.4" height="94.1" fill="#54A24B" />
+<rect x="565.8" y="318.3" width="30.4" height="31.7" fill="#E45756" />
+<rect x="602.2" y="319.4" width="30.4" height="30.6" fill="#72B7B2" />
+<text class="label" x="547.5" y="372" text-anchor="middle">output</text>
+<rect x="682.8" y="340.4" width="30.4" height="9.6" fill="#4C78A8" />
+<rect x="719.3" y="339.5" width="30.4" height="10.5" fill="#54A24B" />
+<rect x="755.8" y="341.4" width="30.4" height="8.6" fill="#E45756" />
+<rect x="792.2" y="298.4" width="30.4" height="51.6" fill="#72B7B2" />
+<text class="label" x="737.5" y="372" text-anchor="middle">softmax</text>
+<rect x="650" y="60" width="14" height="14" fill="#4C78A8" />
+<text class="label" x="672" y="72">naive</text>
+<rect x="650" y="82" width="14" height="14" fill="#54A24B" />
+<text class="label" x="672" y="94">C2</text>
+<rect x="650" y="104" width="14" height="14" fill="#E45756" />
+<text class="label" x="672" y="116">C3</text>
+<rect x="650" y="126" width="14" height="14" fill="#72B7B2" />
+<text class="label" x="672" y="138">BLAS</text>
+</svg>
